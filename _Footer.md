@@ -19,6 +19,8 @@
 * org.junit.jupiter
 * Build with org.apache.maven
 
+### [Структура проекта](https://docs.google.com/document/d/1pNUdKCRiPgYtDyOWmHfMsY9kNdlYdN4jW1TgZTO5blQ/edit?pli=1#heading=h.gqe469etao3i)
+
 ## Описание команд.
 
 > /start - команда запускает бота, после чего бот приветствует пользователя и предлагает выбрать приют
