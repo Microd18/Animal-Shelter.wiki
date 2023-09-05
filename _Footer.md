@@ -8,6 +8,19 @@
 
 Также волонтеры приюта в течение месяца просят новых хозяев присылать ежедневный отчет о том, как животное приспосабливается к новой обстановке. Эту часть работы заказчик тоже попросил передать боту.
 
+
+
+### **Development tools:**
+
+* IntelliJ IDEA
+* Java 11
+* org.springframework.boot 3.1.0
+* com.github.pengrad 6.5.0
+* org.springframework.data 3.1.0
+* org.liquibase
+* org.junit.jupiter
+* Build with org.apache.maven
+
 #### [Структура проекта](https://docs.google.com/document/d/1pNUdKCRiPgYtDyOWmHfMsY9kNdlYdN4jW1TgZTO5blQ/edit?pli=1#heading=h.gqe469etao3i)
 
 ## Описание команд.
