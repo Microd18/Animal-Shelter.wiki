@@ -1,3 +1,3 @@
 Welcome to the Animal-Shelter wiki!
 
-https://docs.google.com/document/d/1pNUdKCRiPgYtDyOWmHfMsY9kNdlYdN4jW1TgZTO5blQ/edit?pli=1#heading=h.gqe469etao3i
+[Структура проекта](https://docs.google.com/document/d/1pNUdKCRiPgYtDyOWmHfMsY9kNdlYdN4jW1TgZTO5blQ/edit?pli=1#heading=h.gqe469etao3i)
